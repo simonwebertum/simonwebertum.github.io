@@ -479,3 +479,14 @@ footer {
   nav { gap:14px; flex-wrap:wrap; }
   .preprint { gap:12px; }
 }
+
+/* Align prose on both edges without stretching the final line. */
+.background p,
+.research-statement,
+.paper-summary,
+.news-list li > span {
+  text-align: justify;
+  text-align-last: left;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
