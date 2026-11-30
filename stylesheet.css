@@ -490,3 +490,9 @@ footer {
   -webkit-hyphens: auto;
   hyphens: auto;
 }
+
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
